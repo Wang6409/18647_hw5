@@ -1,0 +1,28 @@
+{
+  "tune_N": 4096,
+  "cxx": "g++",
+  "cpus": 16,
+  "baseline_gbs": 1.4,
+  "block1": {
+    "B1": 16,
+    "gbs": 8.241
+  },
+  "block2": {
+    "B2": 64,
+    "B1": 16,
+    "gbs": 7.968
+  },
+  "unroll_block1": {
+    "U": 1,
+    "gbs": 8.222
+  },
+  "unroll_block2": {
+    "U": 8,
+    "gbs": 8.341
+  },
+  "omp": {
+    "threads": 12,
+    "gbs": 27.582,
+    "mode": 2
+  }
+}
